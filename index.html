@@ -45,6 +45,8 @@
   .hv-accent:hover { color:var(--accent) !important; }
   .hv-underline:hover { color:var(--accent) !important; border-bottom:1px solid var(--accent) !important; }
   .hv-row:hover { padding-left:24px !important; color:var(--accent) !important; }
+  /* Row whose title link covers the whole row, so it can also hold a second link */
+  .row-link::after { content:""; position:absolute; inset:0; }
   .hv-lift:hover { translate:0 -10px !important; }
 </style>
 </head>
@@ -147,7 +149,7 @@
         </div>
         <div style="margin-top:auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-top:8px">
           <a data-magnetic="" href="https://apps.apple.com/us/app/shoto-ai-photo-picker/id6808456093" target="_blank" rel="noopener" class="hv-fill-light" style="display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;background:var(--accent);color:#0a0a0a;font-weight:500;font-size:15px">View on the App Store ↗</a>
-          <span style="font-family:'Geist Mono',monospace;font-size:12px;color:#737373">Flutter · Vision · Core ML</span>
+          <span style="font-family:'Geist Mono',monospace;font-size:12px;color:#737373">Flutter · Swift · Vision</span>
         </div>
       </div>
       <div data-fan="" style="position:relative;display:flex;justify-content:center;align-items:center;padding:clamp(48px,6vw,80px) 0;background:#151515;overflow:hidden">
@@ -178,7 +180,7 @@
           </div>
           <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap">
             <a data-magnetic="" href="https://apps.apple.com/us/app/scala-daily-health-score/id6790861004" target="_blank" rel="noopener" class="hv-fill-light" style="display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;background:var(--accent);color:#0a0a0a;font-weight:500;font-size:15px">View on the App Store ↗</a>
-            <span style="font-family:'Geist Mono',monospace;font-size:12px;color:#737373">Flutter · Dart · HealthKit</span>
+            <span style="font-family:'Geist Mono',monospace;font-size:12px;color:#737373">Flutter · Rust · HealthKit</span>
           </div>
         </div>
       </div>
@@ -270,15 +272,15 @@
       <span style="flex:2 1 300px;color:#a1a1a1;font-size:15px;line-height:1.55">AI dashboard that learns your writing style from chat logs and replies the way you would. Runs fully offline on LLaMA.</span>
       <span style="font-family:'Geist Mono',monospace;font-size:12px;color:#737373;white-space:nowrap">AI · PHP</span>
     </a>
-    <a data-reveal="" data-view="Repo ↗" href="https://github.com/bakill3/maze-of-me" target="_blank" rel="noopener" class="hv-row" style="display:flex;flex-wrap:wrap;align-items:baseline;column-gap:24px;row-gap:8px;padding:28px 4px;border-bottom:1px solid #1f1f1f;transition:padding .5s cubic-bezier(.16,1,.3,1), color .3s">
+    <div data-reveal="" data-view="Repo ↗" class="hv-row" style="position:relative;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:24px;row-gap:8px;padding:28px 4px;border-bottom:1px solid #1f1f1f;transition:padding .5s cubic-bezier(.16,1,.3,1), color .3s">
       <span style="font-family:'Geist Mono',monospace;font-size:12px;color:#737373;width:28px">02</span>
-      <span style="flex:1 1 220px;font-weight:500;font-size:clamp(26px,3vw,40px);letter-spacing:-0.04em;line-height:1.05">Maze of Me</span>
-      <span style="flex:2 1 300px;color:#a1a1a1;font-size:15px;line-height:1.55">Psychological game built from your own Spotify and Google data, with AI NPCs. Featured by Meta for Developers.</span>
+      <a href="https://github.com/bakill3/maze-of-me" target="_blank" rel="noopener" class="row-link" style="flex:1 1 220px;font-weight:500;font-size:clamp(26px,3vw,40px);letter-spacing:-0.04em;line-height:1.05">Maze of Me</a>
+      <span style="flex:2 1 300px;color:#a1a1a1;font-size:15px;line-height:1.55">Psychological game built from your own Spotify and Google data, with AI NPCs. <a href="https://www.reddit.com/r/learnmachinelearning/comments/1m9yl2p/built_a_cli_game_that_uses_your_googlespotify/" target="_blank" rel="noopener" data-view="Post ↗" class="hv-underline" style="position:relative;z-index:1;color:#ededed;border-bottom:1px solid #444">Featured by Meta for Developers</a>.</span>
       <span style="font-family:'Geist Mono',monospace;font-size:12px;color:#737373;white-space:nowrap">Game · Python</span>
-    </a>
+    </div>
     <a data-reveal="" data-view="Repo ↗" href="https://github.com/bakill3/cavemen-web" target="_blank" rel="noopener" class="hv-row" style="display:flex;flex-wrap:wrap;align-items:baseline;column-gap:24px;row-gap:8px;padding:28px 4px;border-bottom:1px solid #1f1f1f;transition:padding .5s cubic-bezier(.16,1,.3,1), color .3s">
       <span style="font-family:'Geist Mono',monospace;font-size:12px;color:#737373;width:28px">03</span>
-      <span style="flex:1 1 220px;font-weight:500;font-size:clamp(26px,3vw,40px);letter-spacing:-0.04em;line-height:1.05">Cavemen</span>
+      <span style="flex:1 1 220px;font-weight:500;font-size:clamp(26px,3vw,40px);letter-spacing:-0.04em;line-height:1.05">Caveman Web</span>
       <span style="flex:2 1 300px;color:#a1a1a1;font-size:15px;line-height:1.55">Browser extension that makes ChatGPT, Claude and Gemini give shorter answers.</span>
       <span style="font-family:'Geist Mono',monospace;font-size:12px;color:#737373;white-space:nowrap">Chrome Extension</span>
     </a>
@@ -334,7 +336,7 @@
           <li style="margin:0 0 6px">Scala: explainable 0-100 health score computed from HealthKit, nutrition and supplement data (Flutter, Rust).</li>
           <li>Shoto: on-device ranking of burst photos by quality, framing and pose, with no server uploads (Flutter).</li>
         </ul>
-        <p style="margin:12px 0 0;font-family:'Geist Mono',monospace;font-size:12px;line-height:1.6;color:#8a8a8a">Flutter · Rust · Dart · Flame · Core ML · HealthKit</p>
+        <p style="margin:12px 0 0;font-family:'Geist Mono',monospace;font-size:12px;line-height:1.6;color:#8a8a8a">Flutter · Rust · Dart · Swift · Vision · Flame · HealthKit</p>
       </div>
 
       <div data-reveal="" style="position:relative;padding:0 0 44px">
